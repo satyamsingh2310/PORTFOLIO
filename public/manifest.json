@@ -1,0 +1,17 @@
+{
+  "name": "Satyam Singh | Portfolio",
+  "short_name": "Satyam Portfolio",
+  "description": "Portfolio of Satyam Singh, Computer Science & AI Student at Newton School of Technology.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0D10",
+  "theme_color": "#0B0D10",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

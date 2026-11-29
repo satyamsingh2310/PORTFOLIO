@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="ssGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B9CF5" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0B0D10" />
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="url(#ssGrad)" stroke-width="2.5" stroke-opacity="0.8" />
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#8B9CF5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="28" letter-spacing="-1.5">SS</text>
+  <circle cx="50" cy="50" r="3" fill="#10B981" />
+</svg>
